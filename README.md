@@ -48,3 +48,4 @@ Công thức viết LaTeX giữa `$...$`.
 1. Đặt file xuất từ NotebookLM, mỗi chương một file (`L11-C1.md`), vào `_moi/` trên máy (không đưa lên GitHub).
 2. AI xử lý khi được bảo "push": bỏ dấu `\` thừa, đổi tên đầy đủ, thêm phần đầu file theo mẫu, kiểm tra thiếu bài, chuyển vào `lopXX/`, commit và push.
 3. File thô đã xử lý chuyển vào `_moi/da-xong/`, không xóa.
+- Được tham khảo sách nước ngoài (ưu tiên OpenStax) để giảng lý thuyết: diễn đạt lại, ghi nguồn bằng nhãn `[Tham khảo: tên sách, chương]`; khác với SGK thì theo SGK.
