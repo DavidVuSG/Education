@@ -9,6 +9,7 @@ Kho ghi chú Vật lý THPT (bộ "Kết nối tri thức với cuộc sống") 
 | `lop10/`, `lop11/`, `lop12/` | Tổng hợp kiến thức, mỗi chương một file: `L10-C5-dong-luong.md` |
 | `bai-tap/` | Bài tập soạn từ ghi chú: `L10-C5-bai-tap-01.md` |
 | `ghi-chu/` | Ghi chú giảng dạy |
+| `hoa/lop10/` | Hóa học, mỗi chương một file: `H10-C1-cau-tao-nguyen-tu.md` |
 
 Tên file không dấu, nối bằng gạch ngang.
 
