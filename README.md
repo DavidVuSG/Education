@@ -42,3 +42,9 @@ Công thức viết LaTeX giữa `$...$`.
 - Bài tự soạn gắn nhãn `[Tự soạn]`, đáp án và lời giải để cuối file. Kiến thức ngoài ghi chú gắn nhãn `[Ngoài SGK]`.
 - Không đưa file PDF sách giáo khoa lên kho.
 - File "Toàn Tập" ở thư mục gốc là bản xuất thô (còn thừa dấu `\`): đọc file chương trong `lop10/` thay cho nó.
+
+## Thêm ghi chú mới
+
+1. Đặt file xuất từ NotebookLM, mỗi chương một file (`L11-C1.md`), vào `_moi/` trên máy (không đưa lên GitHub).
+2. AI xử lý khi được bảo "push": bỏ dấu `\` thừa, đổi tên đầy đủ, thêm phần đầu file theo mẫu, kiểm tra thiếu bài, chuyển vào `lopXX/`, commit và push.
+3. File thô đã xử lý chuyển vào `_moi/da-xong/`, không xóa.
