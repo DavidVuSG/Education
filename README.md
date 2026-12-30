@@ -41,3 +41,4 @@ Công thức viết LaTeX giữa `$...$`.
 - `da_kiem_tra: false` nghĩa là chưa đối chiếu với SGK: báo cho người dùng khi dùng file đó.
 - Bài tự soạn gắn nhãn `[Tự soạn]`, đáp án và lời giải để cuối file. Kiến thức ngoài ghi chú gắn nhãn `[Ngoài SGK]`.
 - Không đưa file PDF sách giáo khoa lên kho.
+- File "Toàn Tập" ở thư mục gốc là bản xuất thô (còn thừa dấu `\`): đọc file chương trong `lop10/` thay cho nó.
